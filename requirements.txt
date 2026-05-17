@@ -1,0 +1,14 @@
+langchain
+langgraph
+chromadb
+sentence-transformers
+pydantic
+fastapi
+uvicorn
+python-dotenv
+python-docx
+reportlab
+tiktoken
+ollama
+groq
+docx2pdf

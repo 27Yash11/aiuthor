@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+
+# Outputs (large files — share as ZIP separately)
+outputs/*.docx
+outputs/*.pdf
+
+# Traces (share as ZIP separately)
+traces/*.jsonl
+
+# Memory state (reset each run — not tracked)
+memory/*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Chroma DB
+memory/chroma/
