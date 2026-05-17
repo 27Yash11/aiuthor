@@ -1,0 +1,14 @@
+{
+  "total_calls": 5,
+  "total_input_tokens": 6129,
+  "total_output_tokens": 3370,
+  "total_cost_usd": 0.000576,
+  "by_model": {
+    "llama-3.1-8b-instant": {
+      "calls": 5,
+      "input_tokens": 6129,
+      "output_tokens": 3370,
+      "cost_usd": 0.000576
+    }
+  }
+}
