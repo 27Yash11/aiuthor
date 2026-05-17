@@ -1,0 +1,748 @@
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": ["compound interest", "emergency fund"]}, "timestamp": "2026-05-16T06:53:57.624398"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "money behaves like a noisy roommate"}, "timestamp": "2026-05-16T06:53:57.711334"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T07:31:25.236407"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T07:31:54.456464"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T07:31:54.457523"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T07:33:41.305745"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T07:33:41.601570"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T07:35:34.019797"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T07:36:44.691769"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T07:36:44.692947"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T07:40:05.670270"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T07:40:05.672019"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T07:42:52.399643"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T07:42:52.401169"}
+{"operation": "write", "memory_type": "tone_profile", "payload": {"tone_name": "Conversational"}, "timestamp": "2026-05-16T07:45:49.945086"}
+{"operation": "write", "memory_type": "decision_log", "payload": {"decision": "Maintain conversational tone"}, "timestamp": "2026-05-16T07:45:49.947305"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T07:45:49.948392"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T07:45:49.950079"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T07:55:19.324074"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T07:55:19.326259"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T08:06:16.491940"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T08:06:16.495482"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T08:15:22.519874"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T08:15:22.522937"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-16T08:19:16.591738"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T08:22:12.214978"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T08:22:12.217090"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-16T08:33:07.879733"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T08:33:07.880842"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T08:33:07.891439"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T08:34:53.551701"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T08:34:53.551701"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T08:37:08.254126"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T08:37:08.254126"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T08:39:40.127102"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T08:39:40.132246"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T08:43:34.004322"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T08:43:34.004862"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-16T09:04:19.141947"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T09:04:19.143048"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T09:04:19.145224"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T09:06:06.061422"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T09:06:06.061422"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T09:08:22.694897"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T09:08:22.700293"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T09:11:19.819478"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T09:11:19.820566"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T09:14:41.514935"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T09:14:41.514935"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-16T09:28:06.987172"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T09:28:06.987172"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T09:28:06.991720"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T09:32:37.890024"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T09:32:37.892266"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T09:37:20.206487"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T09:37:20.208509"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T09:41:44.658578"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T09:41:44.660106"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T09:46:54.686263"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T09:46:54.688493"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-16T10:08:37.976687"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T10:08:37.978975"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T10:08:37.983013"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T10:13:59.881989"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T10:13:59.883626"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T15:00:43.821914"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T15:00:43.821914"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T15:03:36.808583"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T15:03:36.809730"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T15:06:13.569736"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T15:06:13.571245"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-16T15:16:04.106832"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-16T15:16:04.715055"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-16T15:16:04.755979"}
+{"operation": "write", "memory_type": "tone_profile", "payload": {"tone_name": "Conversational"}, "timestamp": "2026-05-17T10:07:04.492026"}
+{"operation": "write", "memory_type": "decision_log", "payload": {"decision": "Maintain conversational tone"}, "timestamp": "2026-05-17T10:07:04.527230"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:07:04.543250"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:07:04.559219"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:07:05.967186"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:07:05.969232"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:07:07.284085"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:07:07.285264"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:07:08.712763"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:07:08.716815"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:07:10.331985"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:07:10.334512"}
+{"operation": "write", "memory_type": "tone_profile", "payload": {"tone_name": "Conversational"}, "timestamp": "2026-05-17T10:07:49.551320"}
+{"operation": "write", "memory_type": "decision_log", "payload": {"decision": "Maintain conversational tone"}, "timestamp": "2026-05-17T10:07:49.555323"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:07:49.559206"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:07:49.560268"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:07:50.907405"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:07:50.908996"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:07:52.266280"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:07:52.267383"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:07:53.801297"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:07:53.805356"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:07:55.263108"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:07:55.263108"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T10:08:01.703418"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:08:01.706160"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:08:01.722690"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:08:03.011644"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:08:03.012685"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:08:04.581135"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:08:04.582726"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:08:05.889897"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:08:05.892142"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:08:07.312840"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:08:07.312840"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T10:08:35.126432"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:08:35.126432"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:08:35.134128"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:08:40.723352"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:08:40.723352"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:08:46.341679"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:08:46.346369"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:08:50.681846"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:08:50.684566"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:08:57.382354"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:08:57.384532"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T10:09:28.420575"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:09:28.423242"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:09:28.427757"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:09:34.683985"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:09:34.683985"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:09:40.203141"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:09:40.205168"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:09:45.548241"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:09:45.548241"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:09:50.301418"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:09:50.305211"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T10:10:23.068788"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:10:23.070510"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:10:23.073897"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:10:29.534313"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:10:29.534313"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:10:35.226716"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:10:35.227018"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:10:40.626654"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:10:40.626654"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:10:45.882764"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:10:45.884316"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T10:11:15.362903"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:11:15.551528"}
+{"operation": "write", "memory_type": "tone_profile", "payload": {"tone_name": "Conversational"}, "timestamp": "2026-05-17T10:11:49.150981"}
+{"operation": "write", "memory_type": "decision_log", "payload": {"decision": "Maintain conversational tone"}, "timestamp": "2026-05-17T10:11:49.155400"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:11:49.157453"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:11:49.159017"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:11:50.205251"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:11:50.205795"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:11:51.417252"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:11:51.419127"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:11:52.701024"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:11:52.701024"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:11:54.159091"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:11:54.162789"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T10:12:09.420295"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:12:09.423545"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:12:09.426690"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:12:14.934629"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:12:14.935195"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:12:20.206421"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:12:20.208950"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:12:25.544212"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:12:25.548242"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:12:30.928720"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:12:30.931271"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T10:13:00.962622"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:13:00.965899"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:13:00.969307"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:13:06.284396"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:13:06.284396"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:13:11.608101"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:13:11.609697"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:13:16.988867"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:13:16.991960"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:13:22.292269"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:13:22.292269"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T10:13:49.793460"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:13:49.793460"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:13:49.800813"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:13:55.173906"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:13:55.176442"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:14:00.644243"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:14:00.644243"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:14:06.212539"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:14:06.214186"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:14:11.930846"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:14:11.933467"}
+{"operation": "write", "memory_type": "tone_profile", "payload": {"tone_name": "Conversational"}, "timestamp": "2026-05-17T10:19:37.781000"}
+{"operation": "write", "memory_type": "decision_log", "payload": {"decision": "Maintain conversational tone"}, "timestamp": "2026-05-17T10:19:37.784296"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:19:37.787361"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:19:37.787361"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:19:38.635213"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:19:38.640501"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:19:39.624392"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:19:39.626934"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:19:40.951001"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:19:40.951001"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:19:41.882655"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:19:41.883376"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T10:21:00.541978"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:21:00.541978"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:21:00.548576"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:21:08.792228"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:21:08.792228"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:21:24.985999"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:21:24.988532"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:21:34.336880"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:21:34.336880"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:21:46.384397"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:21:46.384397"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T10:22:56.542604"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:22:56.548348"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:22:56.548348"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:23:07.462725"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:23:07.462725"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:23:18.765829"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:23:18.765829"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:23:31.431283"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:23:31.431283"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:23:45.712927"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:23:45.712927"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T10:25:01.442044"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:25:01.442044"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:25:01.448360"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:25:12.876622"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:25:12.876622"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:25:26.016509"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:25:26.019026"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:25:39.491988"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:25:39.491988"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:25:52.100898"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:25:52.100898"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T10:27:03.198072"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:27:03.198072"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:27:03.202365"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:27:16.491797"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:27:16.491797"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:27:29.648043"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:27:29.650755"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:27:40.872982"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:27:40.873587"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:27:52.192075"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:27:52.194771"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T10:29:11.499755"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T10:29:11.542029"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T10:29:11.570484"}
+{"operation": "write", "memory_type": "tone_profile", "payload": {"tone_name": "Conversational"}, "timestamp": "2026-05-17T13:41:26.283906"}
+{"operation": "write", "memory_type": "decision_log", "payload": {"decision": "Maintain conversational tone"}, "timestamp": "2026-05-17T13:41:26.286928"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:41:26.290013"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:41:26.300813"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:41:27.212630"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:41:27.213157"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:41:28.191636"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:41:28.191636"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:41:29.427356"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:41:29.428362"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:41:30.473571"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:41:30.473571"}
+{"operation": "write", "memory_type": "tone_profile", "payload": {"tone_name": "Conversational"}, "timestamp": "2026-05-17T13:46:52.383942"}
+{"operation": "write", "memory_type": "decision_log", "payload": {"decision": "Maintain conversational tone"}, "timestamp": "2026-05-17T13:46:52.389686"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:46:52.391965"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:46:52.391965"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:46:53.318879"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:46:53.320104"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:46:54.384237"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:46:54.384237"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:46:55.773722"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:46:55.776239"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:46:57.100948"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:46:57.100948"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T13:48:11.680663"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:48:11.684233"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:48:11.684233"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:48:23.950963"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:48:23.955061"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:48:37.133985"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:48:37.133985"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:48:49.401406"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:48:49.405529"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:49:02.581003"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:49:02.581003"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T13:50:14.042627"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:50:14.044637"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:50:14.048299"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:50:27.344473"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:50:27.346212"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:50:40.648532"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:50:40.651080"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:50:55.191951"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:50:55.191951"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:51:08.392049"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:51:08.392049"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T13:52:22.177874"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:52:22.178482"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:52:22.181001"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:52:34.601150"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:52:34.604983"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:52:49.884351"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:52:49.884351"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:53:04.236424"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:53:04.237015"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:53:18.726394"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:53:18.726394"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T13:54:39.348062"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:54:39.350084"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:54:39.351094"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:54:53.728254"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:54:53.728254"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:55:05.945722"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:55:05.947733"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:55:20.020628"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:55:20.021642"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:55:32.287129"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:55:32.289651"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T13:56:44.830676"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T13:56:44.876657"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T13:56:44.907625"}
+{"operation": "write", "memory_type": "tone_profile", "payload": {"tone_name": "Conversational"}, "timestamp": "2026-05-17T14:01:08.451208"}
+{"operation": "write", "memory_type": "decision_log", "payload": {"decision": "Maintain conversational tone"}, "timestamp": "2026-05-17T14:01:08.455064"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T14:01:08.455064"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:01:08.455064"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T14:01:09.550948"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:01:09.550948"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T14:01:10.547067"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:01:10.548259"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T14:01:11.698303"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:01:11.701185"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T14:01:12.451324"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:01:12.451324"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T14:02:32.589989"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T14:02:32.589989"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:02:32.592068"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T14:02:47.830710"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:02:47.834305"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T14:03:00.961719"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:03:00.962756"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T14:03:13.530787"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:03:13.530787"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T14:03:28.736074"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:03:28.736074"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "emergency fund", "definition": "A savings fund set aside to cover unexpected expenses and financial emergencies."}, {"term": "compound interest", "definition": "The process by which interest is earned on both the principal amount and any accrued interest."}]}, "timestamp": "2026-05-17T14:04:39.147591"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "referencing_spending_habits"}, "timestamp": "2026-05-17T14:04:39.148115"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_1", "callback_text": "money behaves like a noisy roommate"}, "timestamp": "2026-05-17T14:04:39.158826"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T14:04:39.166756"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:04:39.176486"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T14:04:52.558681"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:04:52.558681"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T14:05:06.851049"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:05:06.851049"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T14:05:20.213584"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:05:20.215099"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T14:05:33.363558"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:05:33.366685"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T14:06:51.315732"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T14:06:51.316858"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:06:51.320527"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T14:07:04.784117"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:07:04.788160"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T14:07:19.939994"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:07:19.942042"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T14:07:33.454943"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:07:33.454943"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T14:07:49.211194"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:07:49.212734"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "emergency fund", "definition": "A savings fund set aside to cover unexpected expenses and financial emergencies."}, {"term": "compound interest", "definition": "The process by which interest is earned on both the principal amount and any accrued interest."}]}, "timestamp": "2026-05-17T14:09:14.148158"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "money behaves like a noisy roommate"}, "timestamp": "2026-05-17T14:09:14.150900"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 4}, "timestamp": "2026-05-17T14:09:14.162612"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:09:14.165821"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 4}, "timestamp": "2026-05-17T14:09:29.266147"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:09:29.266660"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 4}, "timestamp": "2026-05-17T14:09:43.773289"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:09:43.774712"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 4}, "timestamp": "2026-05-17T14:09:59.229136"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:09:59.230003"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 4}, "timestamp": "2026-05-17T14:10:15.572719"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:10:15.573898"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "emergency fund", "definition": "A savings fund set aside to cover unexpected expenses and financial emergencies."}]}, "timestamp": "2026-05-17T14:11:34.726533"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "money behaves like a noisy roommate"}, "timestamp": "2026-05-17T14:11:34.730995"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:11:34.778514"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 5}, "timestamp": "2026-05-17T14:11:34.821050"}
+{"operation": "write", "memory_type": "tone_profile", "payload": {"tone_name": "Conversational"}, "timestamp": "2026-05-17T14:16:32.784024"}
+{"operation": "write", "memory_type": "decision_log", "payload": {"decision": "Maintain conversational tone"}, "timestamp": "2026-05-17T14:16:32.790082"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 5}, "timestamp": "2026-05-17T14:16:32.791112"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:16:32.792137"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 5}, "timestamp": "2026-05-17T14:16:33.858704"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:16:33.862734"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 5}, "timestamp": "2026-05-17T14:16:35.000783"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:16:35.001307"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 5}, "timestamp": "2026-05-17T14:16:36.064473"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:16:36.066665"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 5}, "timestamp": "2026-05-17T14:16:45.620012"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:16:45.622568"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "emergency fund", "definition": "A savings fund set aside to cover unexpected expenses and financial emergencies."}, {"term": "compound interest", "definition": "The process by which interest is earned on both the principal amount and any accrued interest."}]}, "timestamp": "2026-05-17T14:17:44.676580"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "money behaves like a noisy roommate"}, "timestamp": "2026-05-17T14:17:44.676580"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 6}, "timestamp": "2026-05-17T14:17:44.683997"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:17:44.691634"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 6}, "timestamp": "2026-05-17T14:18:03.298362"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:18:03.298362"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 6}, "timestamp": "2026-05-17T14:18:16.659622"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:18:16.659622"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 6}, "timestamp": "2026-05-17T14:18:32.080848"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:18:32.080848"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 6}, "timestamp": "2026-05-17T14:18:45.147527"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:18:45.148654"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "emergency fund", "definition": "A savings fund set aside to cover unexpected expenses and financial emergencies."}, {"term": "compound interest", "definition": "The process by which interest is earned on both the principal amount and any accrued interest."}]}, "timestamp": "2026-05-17T14:19:49.247961"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "referencing_spending_habits"}, "timestamp": "2026-05-17T14:19:49.251080"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_1", "callback_text": "money behaves like a noisy roommate"}, "timestamp": "2026-05-17T14:19:49.260421"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_2", "callback_text": "maintain conversational tone"}, "timestamp": "2026-05-17T14:19:49.271034"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 9}, "timestamp": "2026-05-17T14:19:49.279580"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:19:49.281105"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 9}, "timestamp": "2026-05-17T14:20:01.408091"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:20:01.409218"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 9}, "timestamp": "2026-05-17T14:20:14.627092"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:20:14.627092"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 9}, "timestamp": "2026-05-17T14:20:30.662487"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:20:30.666019"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 9}, "timestamp": "2026-05-17T14:20:43.641718"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:20:43.641718"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "emergency fund", "definition": "A savings fund set aside to cover unexpected expenses and financial emergencies."}, {"term": "compound interest", "definition": "The process by which interest is earned on both the principal amount and any accrued interest."}]}, "timestamp": "2026-05-17T14:21:52.345129"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "money behaves like a noisy roommate"}, "timestamp": "2026-05-17T14:21:52.348235"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_1", "callback_text": "Review your financial goals and priorities"}, "timestamp": "2026-05-17T14:21:52.358045"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_2", "callback_text": "compound interest"}, "timestamp": "2026-05-17T14:21:52.367456"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_3", "callback_text": "maintain conversational tone"}, "timestamp": "2026-05-17T14:21:52.378322"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 13}, "timestamp": "2026-05-17T14:21:52.386465"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:21:52.390022"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 13}, "timestamp": "2026-05-17T14:22:07.084206"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:22:07.084206"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 13}, "timestamp": "2026-05-17T14:22:22.477905"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:22:22.478906"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 13}, "timestamp": "2026-05-17T14:22:36.741752"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:22:36.741752"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 13}, "timestamp": "2026-05-17T14:22:51.542144"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T14:22:51.548613"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "credit score", "definition": "A three-digit number that represents an individual's creditworthiness based on their payment history, credit utilization, length of credit history, and other factors."}, {"term": "credit utilization", "definition": "The percentage of available credit being used by an individual, which can impact their credit score."}, {"term": "compound interest", "definition": "The process by which interest is earned on both the principal amount and any accrued interest."}, {"term": "emergency fund", "definition": "A savings fund set aside to cover unexpected expenses and financial emergencies."}]}, "timestamp": "2026-05-17T14:24:20.283979"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "money behaves like a noisy roommate"}, "timestamp": "2026-05-17T14:24:20.286012"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_1", "callback_text": "Review your financial goals and priorities"}, "timestamp": "2026-05-17T14:24:20.298014"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_2", "callback_text": "compound interest"}, "timestamp": "2026-05-17T14:24:20.308249"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_3", "callback_text": "maintain conversational tone"}, "timestamp": "2026-05-17T14:24:20.318197"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 17}, "timestamp": "2026-05-17T14:24:20.326548"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 4}, "timestamp": "2026-05-17T14:24:20.334315"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 17}, "timestamp": "2026-05-17T14:24:37.018934"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 4}, "timestamp": "2026-05-17T14:24:37.018934"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 17}, "timestamp": "2026-05-17T14:24:53.684097"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 4}, "timestamp": "2026-05-17T14:24:53.689823"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 17}, "timestamp": "2026-05-17T14:25:13.116682"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 4}, "timestamp": "2026-05-17T14:25:13.118712"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 17}, "timestamp": "2026-05-17T14:25:27.684109"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 4}, "timestamp": "2026-05-17T14:25:27.685124"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "emergency fund", "definition": "A savings fund set aside to cover unexpected expenses and financial emergencies."}, {"term": "compound interest", "definition": "The process by which interest is earned on both the principal amount and any accrued interest."}, {"term": "credit score", "definition": "A three-digit number that represents an individual's creditworthiness based on their payment history, credit utilization, length of credit history, and other factors."}, {"term": "credit utilization", "definition": "The percentage of available credit being used by an individual, which can impact their credit score."}]}, "timestamp": "2026-05-17T14:27:00.900939"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "money behaves like a noisy roommate"}, "timestamp": "2026-05-17T14:27:00.902717"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_1", "callback_text": "Review your financial goals and priorities"}, "timestamp": "2026-05-17T14:27:00.920304"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_2", "callback_text": "compound interest"}, "timestamp": "2026-05-17T14:27:00.930739"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 4}, "timestamp": "2026-05-17T14:27:00.975405"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 20}, "timestamp": "2026-05-17T14:27:01.011436"}
+{"operation": "write", "memory_type": "tone_profile", "payload": {"tone_name": "Conversational"}, "timestamp": "2026-05-17T14:45:10.258632"}
+{"operation": "write", "memory_type": "decision_log", "payload": {"decision": "Maintain conversational tone"}, "timestamp": "2026-05-17T14:45:10.260148"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T14:45:10.260148"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T14:45:10.262678"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T14:45:11.270254"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T14:45:11.270254"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T14:45:12.440611"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T14:45:12.441627"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T14:45:13.800868"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T14:45:13.801883"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T14:45:15.098418"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T14:45:15.100939"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T14:46:16.626618"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T14:46:16.631039"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T14:46:16.631039"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T14:46:34.153105"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T14:46:34.153607"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T14:46:49.691632"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T14:46:49.691632"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T14:47:05.126643"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T14:47:05.126643"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T14:47:19.098807"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T14:47:19.100509"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "time blocking", "definition": "A scheduling technique that involves dedicating uninterrupted blocks of time to a specific task."}]}, "timestamp": "2026-05-17T14:48:26.026350"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "time blocking"}, "timestamp": "2026-05-17T14:48:26.031111"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T14:48:26.041979"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T14:48:26.050995"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T14:48:40.591896"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T14:48:40.591896"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T14:48:55.726533"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T14:48:55.726533"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T14:49:04.515864"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T14:49:04.516469"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T14:49:22.235536"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T14:49:22.235536"}
+{"operation": "write", "memory_type": "tone_profile", "payload": {"tone_name": "Conversational"}, "timestamp": "2026-05-17T17:22:25.614513"}
+{"operation": "write", "memory_type": "decision_log", "payload": {"decision": "Maintain conversational tone"}, "timestamp": "2026-05-17T17:22:25.616545"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:22:25.618062"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:22:25.618062"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:22:26.766876"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:22:26.768432"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:22:27.607917"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:22:27.610224"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:22:28.718262"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:22:28.719848"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:22:29.869786"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:22:29.869786"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "time blocking", "definition": "A scheduling technique that involves dedicating uninterrupted blocks of time to a specific task."}]}, "timestamp": "2026-05-17T17:24:09.964177"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "time blocking"}, "timestamp": "2026-05-17T17:24:09.967324"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 2}, "timestamp": "2026-05-17T17:24:09.979283"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:24:09.980354"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 2}, "timestamp": "2026-05-17T17:24:29.484048"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:24:29.484048"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 2}, "timestamp": "2026-05-17T17:24:40.634319"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:24:40.639956"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 2}, "timestamp": "2026-05-17T17:24:54.919828"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:24:54.921338"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 2}, "timestamp": "2026-05-17T17:25:11.066483"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:25:11.071372"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "time blocking", "definition": "A scheduling technique that involves dedicating uninterrupted blocks of time to a specific task."}]}, "timestamp": "2026-05-17T17:26:21.584430"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "time blocking"}, "timestamp": "2026-05-17T17:26:21.587152"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T17:26:21.598114"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:26:21.599158"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T17:26:36.764340"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:26:36.764340"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T17:26:51.889833"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:26:51.890859"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T17:27:08.288376"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:27:08.289898"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T17:27:24.780765"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:27:24.782794"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "time blocking", "definition": "A scheduling technique that involves dedicating uninterrupted blocks of time to a specific task."}, {"term": "context switching", "definition": "The process of switching between different tasks or mental contexts, which can disrupt focus and productivity."}]}, "timestamp": "2026-05-17T17:28:49.358888"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "time blocking"}, "timestamp": "2026-05-17T17:28:49.361888"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_1", "callback_text": "2-minute rule"}, "timestamp": "2026-05-17T17:28:49.385311"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 5}, "timestamp": "2026-05-17T17:28:49.402908"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T17:28:49.417464"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 5}, "timestamp": "2026-05-17T17:29:08.013605"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T17:29:08.015146"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 5}, "timestamp": "2026-05-17T17:29:24.289675"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T17:29:24.291213"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 5}, "timestamp": "2026-05-17T17:29:40.624338"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T17:29:40.626319"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 5}, "timestamp": "2026-05-17T17:29:57.352771"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T17:29:57.354789"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "time blocking", "definition": "A scheduling technique that involves dedicating uninterrupted blocks of time to a specific task."}, {"term": "context switching", "definition": "The process of switching between different tasks or mental contexts, which can disrupt focus and productivity."}]}, "timestamp": "2026-05-17T17:31:17.429350"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "time blocking"}, "timestamp": "2026-05-17T17:31:17.431781"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_1", "callback_text": "2-minute rule"}, "timestamp": "2026-05-17T17:31:17.444751"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 7}, "timestamp": "2026-05-17T17:31:17.452636"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T17:31:17.452636"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 7}, "timestamp": "2026-05-17T17:31:33.699290"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T17:31:33.699290"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 7}, "timestamp": "2026-05-17T17:31:51.208578"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T17:31:51.208578"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 7}, "timestamp": "2026-05-17T17:32:08.947153"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T17:32:08.947673"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 7}, "timestamp": "2026-05-17T17:32:26.153396"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 2}, "timestamp": "2026-05-17T17:32:26.153396"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "time blocking", "definition": "A scheduling technique that involves dedicating uninterrupted blocks of time to a specific task."}, {"term": "context switching", "definition": "The process of switching between different tasks or mental contexts, which can disrupt focus and productivity."}, {"term": "2-minute rule", "definition": "A productivity hack that suggests tackling small tasks that can be done in less than 2 minutes immediately to save mental energy."}]}, "timestamp": "2026-05-17T17:33:48.891123"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "time blocking"}, "timestamp": "2026-05-17T17:33:48.892717"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_1", "callback_text": "2-minute rule"}, "timestamp": "2026-05-17T17:33:48.904910"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 3}, "timestamp": "2026-05-17T17:33:48.952800"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 9}, "timestamp": "2026-05-17T17:33:48.991000"}
+{"operation": "reset", "memory_type": "all", "payload": {"cleared_paths": ["memory/callback_index.json", "memory/glossary.json", "memory/decision_log.json", "memory/tone_profiles.json", "memory/character_bible.json"]}, "timestamp": "2026-05-17T17:42:25.944791"}
+{"operation": "write", "memory_type": "tone_profile", "payload": {"tone_name": "Conversational"}, "timestamp": "2026-05-17T17:42:27.764241"}
+{"operation": "write", "memory_type": "decision_log", "payload": {"decision": "Maintain conversational tone"}, "timestamp": "2026-05-17T17:42:27.766271"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:42:27.766271"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:42:27.766271"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:42:28.758211"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:42:28.758211"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:42:29.669540"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:42:29.671559"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:42:31.302880"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:42:31.307869"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:42:33.603022"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:42:33.603022"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T17:43:56.751170"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:43:56.753147"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:43:56.753147"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:44:12.382319"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:44:12.384345"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:44:33.390663"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:44:33.392686"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:44:49.634623"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:44:49.634623"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:45:09.940639"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:45:09.942896"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T17:46:32.859884"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:46:32.859884"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:46:32.859884"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:46:54.314456"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:46:54.314456"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:47:11.789524"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:47:11.791052"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:47:33.492704"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:47:33.493234"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:47:52.870219"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:47:52.870219"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "Deep Work", "definition": "A state of complete focus and concentration, free from distractions, often necessary for complex and creative tasks."}]}, "timestamp": "2026-05-17T17:49:12.879388"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "Chapter 2: The Four Types of Distractions"}, "timestamp": "2026-05-17T17:49:12.880491"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:49:12.889917"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:49:12.898589"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:49:30.930221"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:49:30.930221"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:49:53.858239"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:49:53.858239"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:50:15.940861"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:50:15.942384"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:50:47.898061"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:50:47.899588"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T17:52:08.002795"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:52:08.004003"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:52:08.004772"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:52:25.752588"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:52:25.752588"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:52:48.784516"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:52:48.784516"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:53:09.272253"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:53:09.272253"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:53:29.072580"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:53:29.072580"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "Deep Work", "definition": "A state of complete focus and concentration, free from distractions, often necessary for complex and creative tasks."}]}, "timestamp": "2026-05-17T17:55:39.680430"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "Chapter 2: The Four Types of Distractions"}, "timestamp": "2026-05-17T17:55:39.682450"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_1", "callback_text": "Chapter 4: The Art of Scheduling Deep Work"}, "timestamp": "2026-05-17T17:55:39.693076"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:55:39.734254"}
+{"operation": "reset", "memory_type": "all", "payload": {"cleared_paths": ["memory/callback_index.json", "memory/glossary.json", "memory/decision_log.json", "memory/tone_profiles.json", "memory/character_bible.json"]}, "timestamp": "2026-05-17T17:56:06.905009"}
+{"operation": "write", "memory_type": "tone_profile", "payload": {"tone_name": "Conversational"}, "timestamp": "2026-05-17T17:56:08.154942"}
+{"operation": "write", "memory_type": "decision_log", "payload": {"decision": "Maintain conversational tone"}, "timestamp": "2026-05-17T17:56:08.157973"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:56:08.157973"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:56:08.157973"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:56:14.504444"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:56:14.504444"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:56:31.622433"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:56:31.622433"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:56:50.934321"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:56:50.934321"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T17:57:09.549488"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T17:57:09.549488"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "Switching costs", "definition": "The mental cost incurred each time we switch between tasks."}]}, "timestamp": "2026-05-17T17:58:29.851198"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "switching costs"}, "timestamp": "2026-05-17T17:58:29.852729"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:58:29.858297"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:58:29.864708"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:58:51.672378"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:58:51.672378"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:59:10.134482"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:59:10.134482"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:59:29.864807"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:59:29.864807"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T17:59:46.008296"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T17:59:46.009819"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T18:01:13.099395"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T18:01:13.099395"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:01:13.102808"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T18:01:30.802830"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:01:30.803851"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T18:01:52.272762"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:01:52.272762"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T18:02:10.499691"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:02:10.502760"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T18:02:25.479716"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:02:25.480774"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "Switching costs", "definition": "The mental cost incurred each time we switch between tasks."}]}, "timestamp": "2026-05-17T18:03:41.773111"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "switching costs"}, "timestamp": "2026-05-17T18:03:41.773111"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 2}, "timestamp": "2026-05-17T18:03:41.784293"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:03:41.789742"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 2}, "timestamp": "2026-05-17T18:04:02.708375"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:04:02.708375"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 2}, "timestamp": "2026-05-17T18:04:16.324199"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:04:16.328661"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 2}, "timestamp": "2026-05-17T18:04:33.353552"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:04:33.353552"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 2}, "timestamp": "2026-05-17T18:04:51.333604"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:04:51.333604"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "Switching costs", "definition": "The mental cost incurred each time we switch between tasks."}]}, "timestamp": "2026-05-17T18:06:04.857308"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "switching costs"}, "timestamp": "2026-05-17T18:06:04.857308"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T18:06:04.871102"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:06:04.873293"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T18:06:24.460890"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:06:24.462402"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T18:06:42.197782"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:06:42.197782"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T18:07:00.102160"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:07:00.102160"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T18:07:19.600838"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:07:19.600838"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "Switching costs", "definition": "The mental cost incurred each time we switch between tasks."}]}, "timestamp": "2026-05-17T18:08:41.816083"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "switching costs"}, "timestamp": "2026-05-17T18:08:41.818597"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:08:41.859951"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 4}, "timestamp": "2026-05-17T18:08:41.901380"}
+{"operation": "reset", "memory_type": "all", "payload": {"cleared_paths": ["memory/callback_index.json", "memory/glossary.json", "memory/decision_log.json", "memory/tone_profiles.json", "memory/character_bible.json"]}, "timestamp": "2026-05-17T18:43:28.136473"}
+{"operation": "write", "memory_type": "tone_profile", "payload": {"tone_name": "Conversational"}, "timestamp": "2026-05-17T18:43:29.499678"}
+{"operation": "write", "memory_type": "decision_log", "payload": {"decision": "Maintain Conversational tone throughout the entire book"}, "timestamp": "2026-05-17T18:43:29.499678"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T18:43:29.503974"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T18:43:29.506006"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T18:43:30.433634"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T18:43:30.433634"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T18:43:32.229843"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T18:43:32.229843"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T18:43:33.433693"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T18:43:33.433693"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 0}, "timestamp": "2026-05-17T18:43:34.658715"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 0}, "timestamp": "2026-05-17T18:43:34.660651"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "Deep Work", "definition": "A state of complete focus, where you're fully immersed in a task."}]}, "timestamp": "2026-05-17T18:44:48.467063"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "Deep Work"}, "timestamp": "2026-05-17T18:44:48.469089"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T18:44:48.476448"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:44:48.484085"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T18:45:11.595469"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:45:11.595469"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T18:45:31.766533"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:45:31.766533"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T18:45:51.237627"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:45:51.237627"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 1}, "timestamp": "2026-05-17T18:46:10.536850"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:46:10.536850"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "Deep Work", "definition": "A state of complete focus, where you're fully immersed in a task."}]}, "timestamp": "2026-05-17T18:47:30.856567"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "Deep Work"}, "timestamp": "2026-05-17T18:47:30.856567"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 2}, "timestamp": "2026-05-17T18:47:30.870243"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:47:30.871265"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 2}, "timestamp": "2026-05-17T18:47:50.131717"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:47:50.131717"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 2}, "timestamp": "2026-05-17T18:48:09.494871"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:48:09.496900"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 2}, "timestamp": "2026-05-17T18:48:27.971233"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:48:27.971233"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 2}, "timestamp": "2026-05-17T18:48:48.385371"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:48:48.385371"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "Deep Work", "definition": "A state of complete focus, where you're fully immersed in a task."}]}, "timestamp": "2026-05-17T18:50:11.755167"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "Deep Work"}, "timestamp": "2026-05-17T18:50:11.760671"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T18:50:11.773806"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:50:11.773806"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T18:50:31.200570"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:50:31.203119"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T18:50:52.107258"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:50:52.110938"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T18:51:10.434837"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:51:10.435500"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T18:51:29.739438"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:51:29.739969"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": []}, "timestamp": "2026-05-17T18:52:58.855761"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T18:52:58.856824"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:52:58.858836"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T18:53:23.320110"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:53:23.323437"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T18:53:40.866397"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:53:40.866397"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T18:53:49.145818"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:53:49.145818"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 3}, "timestamp": "2026-05-17T18:54:09.332136"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:54:09.333161"}
+{"operation": "write", "memory_type": "glossary", "payload": {"terms_added": [{"term": "Deep Work", "definition": "A state of complete focus, where you're fully immersed in a task."}]}, "timestamp": "2026-05-17T18:56:04.367692"}
+{"operation": "write", "memory_type": "callback", "payload": {"callback_id": "cb_0", "callback_text": "Deep Work"}, "timestamp": "2026-05-17T18:56:04.369460"}
+{"operation": "read", "memory_type": "glossary", "payload": {"count": 1}, "timestamp": "2026-05-17T18:58:08.596252"}
+{"operation": "read", "memory_type": "callback", "payload": {"count": 4}, "timestamp": "2026-05-17T18:58:08.636252"}

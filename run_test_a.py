@@ -23,6 +23,15 @@ except RuntimeError:
     def clear_vector_store(): pass
 
 import os
+import json
+import time
+
+# 3 sections per chapter = 3 writer calls instead of 5 → 40% fewer API calls
+WRITER_SECTIONS = ["Opening", "Body", "Closing"]
+
+# Cooldown between chapters to let Groq TPM window partially reset
+CHAPTER_COOLDOWN_SECONDS = 45
+
 
 # ─── Reset ────────────────────────────────────────────────────────────────────
 print("Resetting memory...")
@@ -81,28 +90,46 @@ memory_keeper.initialize_book_memory(
     ]
 )
 
-# ─── Chapters ─────────────────────────────────────────────────────────────────
-generated_chapters = []
+# ─── Chapters (crash-safe with per-chapter save) ─────────────────────────────
+PARTIAL_CACHE = "outputs/test_a_partial.json"
+
+# Load partial progress if it exists (resume after rate-limit crash)
+if os.path.exists(PARTIAL_CACHE):
+    with open(PARTIAL_CACHE) as f:
+        generated_chapters = json.load(f)
+    completed_nums = {ch["chapter_number"] for ch in generated_chapters}
+    print(f"Resuming from partial cache — {len(generated_chapters)} chapters already done.")
+else:
+    generated_chapters = []
+    completed_nums = set()
 
 for chapter in outline["chapters"]:
+    if chapter["chapter_number"] in completed_nums:
+        print(f"Skipping Chapter {chapter['chapter_number']} (already done)")
+        continue
+
     print(f"Generating Chapter {chapter['chapter_number']}: {chapter['title']}")
 
-    facts = researcher.run(
-        chapter_title=chapter["title"],
-        chapter_summary=chapter["summary"]
-    )
-
-    raw_chapter = writer.run(chapter_outline=chapter, facts=facts)
-    humanized   = humanizer.run(raw_text=raw_chapter["content"], tone_profile={"tone_name": TONE_NAME})
-    edited      = editor.run(chapter_text=humanized, chapter_metadata=chapter, tone_profile={"tone_name": TONE_NAME})
-    verified    = fact_checker.run(chapter_text=edited, fact_registry=facts)
+    facts     = researcher.run(chapter_title=chapter["title"], chapter_summary=chapter["summary"])
+    raw_chapter = writer.run(chapter_outline=chapter, facts=facts, sections=WRITER_SECTIONS)
+    humanized = humanizer.run(raw_text=raw_chapter["content"], tone_profile={"tone_name": TONE_NAME})
+    edited    = editor.run(chapter_text=humanized, chapter_metadata=chapter, tone_profile={"tone_name": TONE_NAME})
+    verified  = fact_checker.run(chapter_text=edited, fact_registry=facts)
 
     generated_chapters.append({"chapter_number": chapter["chapter_number"], "title": chapter["title"], "content": verified})
     memory_keeper.update_after_chapter(raw_chapter)
 
-# Cache chapter content for Test D
+    # Save progress after every chapter so a crash can resume here
+    with open(PARTIAL_CACHE, "w") as f:
+        json.dump(generated_chapters, f, indent=2)
+    print(f"  ✓ Chapter {chapter['chapter_number']} saved. Cooling down {CHAPTER_COOLDOWN_SECONDS}s...")
+    time.sleep(CHAPTER_COOLDOWN_SECONDS)
+
+# All chapters done — save final cache and remove partial
 with open("outputs/test_a_chapters.json", "w") as f:
     json.dump(generated_chapters, f, indent=2)
+if os.path.exists(PARTIAL_CACHE):
+    os.remove(PARTIAL_CACHE)
 print("Chapters cached to outputs/test_a_chapters.json")
 
 # ─── Matter ───────────────────────────────────────────────────────────────────

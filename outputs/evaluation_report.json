@@ -1,0 +1,38 @@
+{
+  "structure": {
+    "Dedication": true,
+    "Table of Contents": true,
+    "Foreword": true,
+    "Preface": true,
+    "Acknowledgments": true,
+    "Introduction": true,
+    "Afterword": true,
+    "Glossary": true,
+    "References": true,
+    "About the Author": true,
+    "Back Cover": true
+  },
+  "ai_tells": {
+    "count": 1,
+    "phrases": [
+      "but also"
+    ]
+  },
+  "tone_fidelity": {
+    "tone": "Conversational",
+    "score": 1.0
+  },
+  "callback_usage": {
+    "matched_callbacks": [
+      "Deep Work",
+      "Deep Work",
+      "Deep Work",
+      "Deep Work"
+    ],
+    "count": 4
+  },
+  "fact_coverage": {
+    "matched_facts": [],
+    "coverage_count": 0
+  }
+}

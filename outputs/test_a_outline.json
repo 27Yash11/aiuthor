@@ -1,0 +1,98 @@
+{
+  "title": "Smart Money Moves",
+  "subtitle": "A Beginner's Guide to Taking Control of Your Finances",
+  "tone": "Conversational",
+  "target_audience": "Young adults in their 20s who feel overwhelmed by money",
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "The Money Mindset Shift",
+      "goal": "Introduce the concept of a positive money mindset and its impact on financial well-being",
+      "summary": "In this chapter, we'll explore the emotional and psychological aspects of managing money and how to develop a healthier relationship with it.",
+      "callback_opportunities": [
+        "The Hour You Keep Stealing From Yourself"
+      ]
+    },
+    {
+      "chapter_number": 2,
+      "title": "Understanding Your Financial Goals",
+      "goal": "Help readers identify and set realistic financial objectives",
+      "summary": "This chapter will guide you through the process of setting SMART financial goals and creating a plan to achieve them.",
+      "callback_opportunities": [
+        "Why Your Brain Is Lying to You About Multitasking"
+      ]
+    },
+    {
+      "chapter_number": 3,
+      "title": "Budgeting 101",
+      "goal": "Teach readers how to create a simple and effective budget",
+      "summary": "In this chapter, we'll break down the basics of budgeting and provide you with a step-by-step guide to creating a budget that works for you.",
+      "callback_opportunities": [
+        "Maintaining Focus Over Time"
+      ]
+    },
+    {
+      "chapter_number": 4,
+      "title": "The 50/30/20 Rule",
+      "goal": "Introduce the concept of allocating income into three categories",
+      "summary": "This chapter will explain the 50/30/20 rule and how to apply it to your financial situation.",
+      "callback_opportunities": [
+        "Improving Your Productivity"
+      ]
+    },
+    {
+      "chapter_number": 5,
+      "title": "Saving for Emergencies",
+      "goal": "Emphasize the importance of building an emergency fund",
+      "summary": "In this chapter, we'll discuss the importance of having a cushion for unexpected expenses and provide tips on how to build one.",
+      "callback_opportunities": [
+        "What Silence Sounds Like When You Finally Find It"
+      ]
+    },
+    {
+      "chapter_number": 6,
+      "title": "Investing for Beginners",
+      "goal": "Introduce the concept of investing and its benefits",
+      "summary": "This chapter will provide an overview of investing and offer guidance on how to get started.",
+      "callback_opportunities": [
+        "The Lost Art of Concentration"
+      ]
+    },
+    {
+      "chapter_number": 7,
+      "title": "Managing Debt",
+      "goal": "Offer strategies for tackling debt and creating a plan for debt repayment",
+      "summary": "In this chapter, we'll discuss the different types of debt and provide tips on how to pay off your debts efficiently.",
+      "callback_opportunities": [
+        "Why Your Brain Is Lying to You About Multitasking"
+      ]
+    },
+    {
+      "chapter_number": 8,
+      "title": "Building Credit",
+      "goal": "Explain the importance of credit scores and provide tips on how to build a good credit history",
+      "summary": "This chapter will cover the basics of credit scores and offer advice on how to maintain a good credit score.",
+      "callback_opportunities": [
+        "Maintaining Focus Over Time"
+      ]
+    },
+    {
+      "chapter_number": 9,
+      "title": "Avoiding Financial Pitfalls",
+      "goal": "Highlight common financial mistakes and provide guidance on how to avoid them",
+      "summary": "In this chapter, we'll discuss common financial pitfalls and offer advice on how to steer clear of them.",
+      "callback_opportunities": [
+        "Understanding Distraction"
+      ]
+    },
+    {
+      "chapter_number": 10,
+      "title": "Taking Control of Your Finances",
+      "goal": "Summarize key takeaways and provide a plan for continued financial growth",
+      "summary": "This final chapter will summarize the key concepts learned throughout the book and provide a plan for continued financial growth.",
+      "callback_opportunities": [
+        "Improving Your Productivity"
+      ]
+    }
+  ]
+}
