@@ -5,6 +5,9 @@ from utils.logger import (
     log_memory_io
 )
 
+# Ensure memory directory exists on first run (fresh clone safety)
+os.makedirs("memory", exist_ok=True)
+
 
 def load_memory(
     memory_path: str
